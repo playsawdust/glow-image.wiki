@@ -40,5 +40,7 @@ ImageData b = PNGImageLoader.load(TestClass.class.getClassLoader().getResourceAs
 
 ImageEditor bEditor = ImageEditor.edit(b);
 bEditor.drawImage(a, 10, 10, BlendMode.LINEAR_BURN, 0.5); //blend with LINEAR_BURN and apply with 50% opacity
+//Opacity blends are applied using a high-quality linear colorspace method to avoid haloes
+
 //No close or dispose is needed here, the operation is complete at the end of the method call.
 ```
